@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collection | SolaraJewelly</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/products.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/collection.js"></script>
+</head>
+<body>
+  <div class="diamond-rain" aria-hidden="true"></div>
+
+  <header class="site-header solid">
+    <a class="brand" href="index.html">Solara<span>Jewelly</span></a>
+    <button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="about.html">Maison</a>
+      <a href="contact.html">Contact</a>
+      <button class="bag-button" type="button">Bag <span class="bag-count">0</span></button>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="collection-hero reveal">
+      <p class="eyebrow">Shop SolaraJewelly</p>
+      <h1>High jewellery collection</h1>
+      <p>Browse by category, colour, size, and price. Built with a smooth collection layout inspired by premium jewellery stores and modern street-luxury collection pages.</p>
+    </section>
+
+    <section class="shop-layout">
+      <aside class="filters reveal">
+        <h2>Filter</h2>
+
+        <label>Category</label>
+        <select id="categoryFilter">
+          <option value="all">All Jewellery</option>
+          <option value="rings">Rings</option>
+          <option value="necklaces">Necklaces</option>
+          <option value="bracelets">Bracelets</option>
+          <option value="earrings">Earrings</option>
+        </select>
+
+        <label>Metal Colour</label>
+        <select id="colourFilter">
+          <option value="all">All Colours</option>
+          <option value="gold">Gold</option>
+          <option value="silver">Silver</option>
+          <option value="rose">Rose Gold</option>
+        </select>
+
+        <label>Price</label>
+        <select id="priceFilter">
+          <option value="all">All Prices</option>
+          <option value="0-250">Under $250</option>
+          <option value="250-500">$250 - $500</option>
+          <option value="500-1000">$500 - $1000</option>
+          <option value="1000-9999">$1000+</option>
+        </select>
+
+        <label>Sort</label>
+        <select id="sortFilter">
+          <option value="featured">Featured</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+          <option value="name">Name</option>
+        </select>
+
+        <button class="btn ghost full" id="clearFilters" type="button">Clear Filters</button>
+      </aside>
+
+      <section class="products-area">
+        <div class="products-top">
+          <h2>Collection</h2>
+          <p><span id="productCount">0</span> pieces</p>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="pagination" id="pagination"></div>
+      </section>
+    </section>
+  </main>
+
+  <aside class="bag-drawer" aria-hidden="true">
+    <div class="bag-head">
+      <h2>Your Bag</h2>
+      <button class="close-bag" type="button">×</button>
+    </div>
+    <div class="bag-items"></div>
+    <div class="bag-footer">
+      <div class="bag-total-row"><span>Total</span><strong class="bag-total">$0</strong></div>
+      <a href="checkout.html" class="btn primary full">Checkout</a>
+    </div>
+  </aside>
+</body>
+</html>

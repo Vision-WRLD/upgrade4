@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product View | SolaraJewelly</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/products.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/product.js"></script>
+</head>
+<body>
+  <div class="diamond-rain" aria-hidden="true"></div>
+
+  <header class="site-header solid">
+    <a class="brand" href="index.html">Solara<span>Jewelly</span></a>
+    <button class="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="collection.html">Collection</a>
+      <a href="about.html">Maison</a>
+      <a href="contact.html">Contact</a>
+      <button class="bag-button" type="button">Bag <span class="bag-count">0</span></button>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="product-view">
+      <div class="product-gallery reveal">
+        <div class="zoom-wrap" id="zoomWrap">
+          <img id="mainProductImage" alt="SolaraJewelly product">
+        </div>
+        <div class="thumb-row" id="thumbRow"></div>
+      </div>
+
+      <div class="product-details reveal">
+        <p class="eyebrow" id="productCategory"></p>
+        <h1 id="productName"></h1>
+        <p class="product-price" id="productPrice"></p>
+        <p class="productDescription"></p>
+
+        <div class="option-block">
+          <h3>Metal colour</h3>
+          <div class="swatches" id="colourOptions"></div>
+        </div>
+
+        <div class="option-block">
+          <h3>Size</h3>
+          <div class="size-options" id="sizeOptions"></div>
+        </div>
+
+        <div class="product-notes">
+          <p>Move your cursor over the main image to zoom into the jewellery details.</p>
+          <p>Colour and size choices are saved with your bag item.</p>
+        </div>
+
+        <button class="btn primary full" id="addProductToBag" type="button">Add to Bag</button>
+        <a class="btn ghost full" href="collection.html">Back to Collection</a>
+      </div>
+    </section>
+  </main>
+
+  <aside class="bag-drawer" aria-hidden="true">
+    <div class="bag-head">
+      <h2>Your Bag</h2>
+      <button class="close-bag" type="button">×</button>
+    </div>
+    <div class="bag-items"></div>
+    <div class="bag-footer">
+      <div class="bag-total-row"><span>Total</span><strong class="bag-total">$0</strong></div>
+      <a href="checkout.html" class="btn primary full">Checkout</a>
+    </div>
+  </aside>
+</body>
+</html>

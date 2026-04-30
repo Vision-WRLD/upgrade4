@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | SolaraJewelly</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/products.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/checkout.js"></script>
+</head>
+<body>
+  <div class="diamond-rain" aria-hidden="true"></div>
+
+  <header class="site-header solid">
+    <a class="brand" href="index.html">Solara<span>Jewelly</span></a>
+    <nav class="main-nav">
+      <a href="collection.html">Continue Shopping</a>
+      <button class="bag-button" type="button">Bag <span class="bag-count">0</span></button>
+    </nav>
+  </header>
+
+  <main class="page checkout-page">
+    <section class="checkout-form reveal">
+      <p class="eyebrow">Secure checkout demo</p>
+      <h1>Checkout</h1>
+      <p>This checkout works as a full front-end demo. It collects order details and shows a success message without taking real payment.</p>
+
+      <form id="checkoutForm">
+        <div class="two-col">
+          <input required placeholder="First name">
+          <input required placeholder="Last name">
+        </div>
+        <input required type="email" placeholder="Email address">
+        <input required placeholder="Street address">
+        <div class="two-col">
+          <input required placeholder="City">
+          <input required placeholder="Postal code">
+        </div>
+        <input required placeholder="Card number demo: 4242 4242 4242 4242">
+        <div class="two-col">
+          <input required placeholder="MM/YY">
+          <input required placeholder="CVV">
+        </div>
+        <button class="btn primary full" type="submit">Place Order</button>
+      </form>
+      <div class="success-message" id="successMessage">Your SolaraJewelly demo order has been placed successfully.</div>
+    </section>
+
+    <aside class="order-summary reveal">
+      <h2>Order Summary</h2>
+      <div id="checkoutItems"></div>
+      <div class="summary-line"><span>Subtotal</span><strong id="checkoutSubtotal">$0</strong></div>
+      <div class="summary-line"><span>Estimated Shipping</span><strong>Free</strong></div>
+      <div class="summary-line total"><span>Total</span><strong id="checkoutTotal">$0</strong></div>
+    </aside>
+  </main>
+
+  <aside class="bag-drawer" aria-hidden="true">
+    <div class="bag-head">
+      <h2>Your Bag</h2>
+      <button class="close-bag" type="button">×</button>
+    </div>
+    <div class="bag-items"></div>
+    <div class="bag-footer">
+      <div class="bag-total-row"><span>Total</span><strong class="bag-total">$0</strong></div>
+      <a href="checkout.html" class="btn primary full">Checkout</a>
+    </div>
+  </aside>
+</body>
+</html>
